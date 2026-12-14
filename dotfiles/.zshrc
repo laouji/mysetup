@@ -12,4 +12,13 @@ if [ -d ~/.shell_completion.d ]; then
   for file in ~/.shell_completion.d/*; do
     . $file
   done
+
+  for file in ~/.oh-my-zsh/custom/completions/*; do
+    . $file
+  done
+fi
+
+if [ -e '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh' ];
+then
+  . '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh'
 fi

@@ -13,6 +13,7 @@ curl -o ~/.vim/colors/wombat.vim https://raw.githubusercontent.com/vim-scripts/W
 cd ~/.vim/bundle && git clone https://github.com/drewtempelmeyer/palenight.vim.git
 cd ~/.vim/bundle && git clone https://github.com/arcticicestudio/nord-vim.git
 cd ~/.vim/bundle && git clone https://github.com/joshdick/onedark.vim.git
+cd ~/.vim/bundle && git clone https://github.com/pasky/claude.vim.git
 
 for folder in "swap" "backup" "undo"; do
   mkdir -p ~/.vimtemp/$folder/

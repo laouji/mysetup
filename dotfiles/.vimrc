@@ -11,6 +11,11 @@ colorscheme candycode
 
 filetype plugin on
 let g:go_disable_autoinstall = 0
+let g:go_build_tags = "it"
+"let g:claude_map_implement = ",ci"
+"let g:claude_map_open_chat = ",cc"
+"let g:claude_map_send_chat_message = "<C-]>"
+"let g:claude_map_cancel_response = ",cx"
 
 hi Comment ctermfg=5 cterm=NONE
 set backspace=indent,eol,start
@@ -74,6 +79,7 @@ inoremap <C-U>  <C-O>u
 inoremap <C-b>  <C-x><C-o>
 
 " go stuff
+imap ,iferr  if err != nil {<Return><Return>}<ESC>ki
 imap ,errf  fmt.Errorf("", err)<ESC>F"i
 imap ,logf  log.Printf("%+v", )<ESC>F i
 imap ,for  for i := 0; i < ; i ++ {<Return>}<ESC>kF;i
